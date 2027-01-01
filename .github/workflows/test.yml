@@ -4,7 +4,7 @@ name: 'test_wk'
 on:
   schedule:
     #- cron: '0 1 * * *'  # 每天1点 UTC 时间执行
-    - cron: "23 18 */15 * *"
+    - cron: "36 17 */15 * *"
   # 点击star时触发运行
   #watch:
     #types: started
